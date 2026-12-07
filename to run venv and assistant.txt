@@ -1,0 +1,10 @@
+Open VS Code, then go to File > Open Folder and choose voice-assistant.
+Open the terminal with Ctrl+`.
+Activate the venv:
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+venv\Scripts\activate
+
+
+Run it:
+python voice_assistant.py
